@@ -1,0 +1,15 @@
+{
+  "actorSpecification": 1,
+  "name": "georeach-ip-geo-timezone-email-verify",
+  "title": "GeoReach: IP Geolocation, Geocoding, Timezones & Email Verify",
+  "description": "IP geolocation, address geocoding, timezone conversion and email MX/deliverability checks using free public data. Zero API keys required.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./INPUT_SCHEMA.json",
+  "output": "./OUTPUT_SCHEMA.json",
+  "dockerfile": "../Dockerfile",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024
+}

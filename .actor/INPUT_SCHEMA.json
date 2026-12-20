@@ -1,0 +1,38 @@
+{
+  "title": "GeoReach input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Mode",
+      "type": "string",
+      "description": "Choose what to run: email-verify (Email syntax + MX/deliverability check), ip-geo (IP geolocation lookup), geocode (Address/place geocoding), timezone (Timezone current time & offset).",
+      "enum": [
+        "email-verify",
+        "ip-geo",
+        "geocode",
+        "timezone"
+      ],
+      "default": "email-verify",
+      "editor": "select"
+    },
+    "targets": {
+      "title": "Targets",
+      "type": "array",
+      "description": "One target per line. Examples: email-verify: 'hello@gmail.com'; ip-geo: '8.8.8.8'; geocode: 'Eiffel Tower, Paris'; timezone: 'Europe/Bucharest'. Leave empty to use the example for the selected mode.",
+      "editor": "stringList",
+      "prefill": [
+        "hello@gmail.com"
+      ]
+    },
+    "maxItems": {
+      "title": "Max items",
+      "type": "integer",
+      "description": "Maximum number of targets to process (1-200).",
+      "default": 25,
+      "minimum": 1,
+      "maximum": 200
+    }
+  },
+  "required": []
+}

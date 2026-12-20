@@ -1,0 +1,30 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "events": [
+    {
+      "eventName": "apify-actor-start",
+      "title": "Actor start",
+      "priceUsd": 0.005
+    },
+    {
+      "eventName": "email-verify",
+      "title": "Email syntax + MX/deliverability check",
+      "priceUsd": 0.003
+    },
+    {
+      "eventName": "ip-geo",
+      "title": "IP geolocation lookup",
+      "priceUsd": 0.003
+    },
+    {
+      "eventName": "geocode",
+      "title": "Address/place geocoding",
+      "priceUsd": 0.004
+    },
+    {
+      "eventName": "timezone",
+      "title": "Timezone current time & offset",
+      "priceUsd": 0.002
+    }
+  ]
+}
